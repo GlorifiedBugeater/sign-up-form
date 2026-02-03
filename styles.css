@@ -1,0 +1,100 @@
+body {
+  font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  display: flex;
+}
+
+#background {
+flex-direction: row;
+
+}
+
+
+
+#text {
+    flex: 1.5;
+    background-color: gainsboro;
+    padding: 20px;
+    
+}
+
+#top, #botton {
+
+    flex-grow: 1;
+}
+
+#odin {
+    flex-grow: 0.3;
+}
+
+#formBox {
+    
+    display: grid;
+    grid-template-columns:100px 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px; 
+    background-color: white;
+    -webkit-box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.16); 
+box-shadow: 0px 3px 0px 0px rgba(0,0,0,0.16);
+   
+
+}
+
+.child1 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.child2 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.child3 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.child4 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.child5 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+.child6 {
+
+    grid-row: span 1;
+    grid-column: span 2;
+}
+
+
+#email:invalid {
+    border-color: red;
+}
+
+
+
+
+button {
+
+    size: 15px;
+    padding: 5px;
+    border-radius: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: aqua;
+    font-size: large;
+    font-weight: 700;
+}
+
+#background {
+    background-image: url("images/background.jpg");
+    background-size: contain;
+}
